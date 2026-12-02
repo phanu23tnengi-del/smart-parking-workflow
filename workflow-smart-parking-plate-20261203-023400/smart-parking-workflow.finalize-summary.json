@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\candidate.json",
+    "sha256": "36a2421a6024c2042cabe942deb789f8a9af23e45b2481a584938074589594fb",
+    "bytes": 7433
+  },
+  "artifact": {
+    "path": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\smart-parking-workflow.html",
+    "sha256": "f78d3e7870c91dc298d90fcc30507646996e19d806e0315ff3cb4bca5323f333",
+    "bytes": 864620
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\smart-parking-workflow.finalize.json",
+    "summaryReceipt": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\smart-parking-workflow.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\smart-parking-workflow.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T19:35:14.769Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.4. A previous check at 2026-12-02T19:35:14.769Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9094,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

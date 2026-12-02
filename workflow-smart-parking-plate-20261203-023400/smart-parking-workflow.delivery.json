@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "bb9af81b-d16b-4978-879f-f2a5d0433cdb",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\candidate.json",
+  "output": "C:\\Users\\PHANU23\\PJYOLOAI_V1\\CodeProject\\parking-project\\.archify\\workflow-smart-parking-plate-20261203-023400\\smart-parking-workflow.html",
+  "specification": {
+    "sha256": "36a2421a6024c2042cabe942deb789f8a9af23e45b2481a584938074589594fb",
+    "bytes": 7433
+  },
+  "artifact": {
+    "sha256": "f78d3e7870c91dc298d90fcc30507646996e19d806e0315ff3cb4bca5323f333",
+    "bytes": 864620
+  }
+}
